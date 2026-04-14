@@ -8,10 +8,9 @@
 }
 
 .cursos {
-  justify-content: center;
+  justify-content: justify;
   gap: 20px;
   flex-wrap: wrap;
-  text-align: center;
   display: grid;
   grid-template-columns: repeat(2, 1fr); /* 2 por linha */
   gap: 20px;
@@ -73,7 +72,7 @@ section {
 }
 
 #sobre p {
-    text-align: center;
+    text-align: justify;
     line-height: 1.6;
 }
 
